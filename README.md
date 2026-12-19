@@ -110,3 +110,10 @@ Check release notes before upgrade.
 Feature requests and compatibility fixes are welcomed.
 ## 📄 License
 MIT
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
